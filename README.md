@@ -8,7 +8,7 @@
 # Local Setup
 - ## By CLI
   ```bash
-  git clone https://github.com/ShubSi26/Pay-Now.git
+  https://github.com/SakshamDutt/Pay-Now.git
   ```
   In home folder, run
   ```bash
